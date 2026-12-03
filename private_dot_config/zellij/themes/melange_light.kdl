@@ -1,0 +1,15 @@
+themes {
+    melange_light {
+        fg "#54433A"
+        bg "#F1F1F1"
+        black "#54433A"
+        red "#BF0021"
+        green "#3A684A"
+        yellow "#A06D00"
+        blue "#465AA4"
+        magenta "#904180"
+        cyan "#3D6568"
+        white "#7D6658"
+        orange "#BC5C00"
+    }
+}

@@ -17,7 +17,8 @@ plugins {
     }
 }
 
-theme "gruvbox-dark"
+theme_dark "melange_dark"
+theme_light "melange_light"
 pane_frame_style "full"
 
 on_force_close "quit"

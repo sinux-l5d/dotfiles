@@ -1,6 +1,6 @@
 [general]
 import = [
-  "~/.config/alacritty/melange.toml"
+  "~/.config/alacritty/melange_dark.toml"
 ]
 
 [bell]

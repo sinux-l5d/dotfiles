@@ -1,0 +1,15 @@
+themes {
+    melange_dark {
+        fg "#ECE1D7"
+        bg "#292522"
+        black "#34302C"
+        red "#D47766"
+        green "#85B695"
+        yellow "#EBC06D"
+        blue "#A3A9CE"
+        magenta "#CF9BC2"
+        cyan "#89B3B6"
+        white "#C1A78E"
+        orange "#E49B5D"
+    }
+}

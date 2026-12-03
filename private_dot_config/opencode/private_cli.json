@@ -1,0 +1,8 @@
+{
+  "keybinds": {
+    "command.palette.show": "ctrl+space"
+  },
+  "theme": {
+    "name": "melange"
+  }
+}
