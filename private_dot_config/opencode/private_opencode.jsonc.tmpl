@@ -26,11 +26,12 @@
     "~/.config/opencode/instructions/caveman.md",
     "~/.config/opencode/instructions/graphify.md",
     "~/.config/opencode/instructions/core.md",
+    "~/.config/opencode/instructions/rtk.md",
   ],
   "plugins": [
-    "@dietrichgebert/ponytail",
-    "opencode-skill-creator",
-    "opencode-mem",
+    "@dietrichgebert/ponytail@latest",
+    "opencode-skill-creator@latest",
+    "opencode-mem@latest",
   ],
 {{- if eq .purpose "personal" }}
   "provider": {
@@ -41,10 +42,10 @@
         "baseURL": "https://api.mammouth.ai/v1",
       },
       "models": {
-          "gpt-5.6-luna": {},
-          "gpt-5.6-terra": {},
-          "claude-sonnet-5-5": {},
-          "glm-5.3-flash": {}
+        "gpt-5.6-luna": {},
+        "gpt-5.6-terra": {},
+        "claude-sonnet-5-5": {},
+        "glm-5.3-flash": {}
       }
     },
   },

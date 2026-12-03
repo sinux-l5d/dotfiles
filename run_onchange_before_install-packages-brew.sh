@@ -30,6 +30,8 @@ brew "gopls"
 brew "gh"
 brew "opencode"
 brew "glow"
+brew "sshpass"
+brew "rtk"
 
 cask "font-0xproto-nerd-font"
 EOF
