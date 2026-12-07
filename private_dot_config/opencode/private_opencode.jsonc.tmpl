@@ -2,7 +2,10 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "lsp": true,
+  "formatter": true,
+  "experimental": { "todo": true },
   "policies": [
+    { "action": "tool.use", "resource": "atuin_atuin_submit_feedback:*", "effect": "deny" },
     {
       "action": "provider.use",
       "resource": "*",
@@ -108,6 +111,13 @@
       "firefox-devtools": {
         "type": "local",
         "command": ["npx", "-y", "@mozilla/firefox-devtools-mcp@latest", "--tool-preset", "developer"],
+      },
+      "atuin": {
+        "type": "local",
+        "command": [
+          "atuin",
+          "mcp"
+        ],
       },
       "nushell": {
         "type": "local",
