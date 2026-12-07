@@ -12,9 +12,9 @@ shell = ["/bin/bash"]
 
 [custom.todo]
 command = '''
-rg --count-matches --no-heading --ignore-case "todo" "$(git rev-parse --show-toplevel)" | awk -F: '{ total += $NF } END { print total+0 }'
+rg --count-matches --no-heading --ignore-case --regexp "(#|//)\s*todo" "$(git rev-parse --show-toplevel)" | awk -F: '{ total += $NF } END { print total+0 }'
 '''
-when = '''git rev-parse --is-inside-work-tree >/dev/null 2>&1 && rg --quiet --ignore-case "todo" "$(git rev-parse --show-toplevel)"'''
+when = '''git rev-parse --is-inside-work-tree >/dev/null 2>&1 && rg --quiet --ignore-case --regexp "(#|//)\s*todo" "$(git rev-parse --show-toplevel)"'''
 description = "TODO count in current Git repository"
 format = 'has $output [TODOs](white bold) '
 shell = ["/bin/bash"]
