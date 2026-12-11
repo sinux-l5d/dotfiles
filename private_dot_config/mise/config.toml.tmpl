@@ -1,6 +1,6 @@
 [tools]
 {{- if eq .purpose "work" }}
-azure = { version = "latest", uvx_args = "--prerelease=disallow" }
+azure = "latest"
 azure-kubelogin = "latest"
 "github:JuSuperSonic/azkv" = "latest"
 {{- end }}
@@ -15,7 +15,7 @@ opentofu = "latest"
 
 kubectl = "1"
 krew = "v0.5.0"
-prek = "0.4"
+prek = "0.6"
 watchexec = "latest"
 "pypi:graphifyy" = { version = "latest", extras = ["terraform"] }
 "go:golang.org/x/tools/gopls" = "latest"
